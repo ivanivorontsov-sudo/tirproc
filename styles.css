@@ -1,3 +1,7 @@
+@font-face { font-family: "Tirproc Serif"; src: url("fonts/DejaVuSerif.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Tirproc Serif"; src: url("fonts/DejaVuSerif-Bold.ttf") format("truetype"); font-weight: 600 900; }
+@font-face { font-family: "Tirproc Sans"; src: url("fonts/DejaVuSans.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Tirproc Sans"; src: url("fonts/DejaVuSans-Bold.ttf") format("truetype"); font-weight: 600 900; }
 :root {
   --ink: #1c1612;
   --paper: #f4efe6;
@@ -6,7 +10,7 @@
   --muted: #7a6d60;
   --accent: #9c3b32;
   --shadow: 0 10px 30px rgba(40, 24, 12, 0.08);
-  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-family: "Tirproc Serif", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "DejaVu Serif", "Noto Serif", "Tirproc Sans", "Noto Sans", "DejaVu Sans", sans-serif;
 }
 * { box-sizing: border-box; }
 body {

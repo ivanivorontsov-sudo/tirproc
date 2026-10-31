@@ -386,7 +386,7 @@ async function exportPng() {
   ctx.fillStyle = "#f4efe6";
   ctx.fillRect(0, 0, width, height);
   ctx.fillStyle = "#1c1612";
-  ctx.font = "28px Georgia";
+  ctx.font = "28px 'Tirproc Serif', Georgia, 'DejaVu Serif', serif";
   ctx.fillText(board.title || "Тирпроц", 24, 42);
   for (let i = 0; i < board.tiers.length; i++) {
     const tier = board.tiers[i];
@@ -394,7 +394,7 @@ async function exportPng() {
     ctx.fillStyle = tier.color;
     ctx.fillRect(16, y, labelW, rowH - 8);
     ctx.fillStyle = "#fff";
-    ctx.font = "bold 22px Georgia";
+    ctx.font = "bold 22px 'Tirproc Serif', Georgia, 'DejaVu Serif', serif";
     ctx.fillText(tier.label, 28, y + 48);
     ctx.fillStyle = "#fffaf3";
     ctx.fillRect(16 + labelW, y, width - labelW - 32, rowH - 8);
@@ -409,7 +409,7 @@ async function exportPng() {
         ctx.fillStyle = "#efe6da";
         ctx.fillRect(x, y + 8, 72, 72);
         ctx.fillStyle = "#1c1612";
-        ctx.font = "16px Georgia";
+        ctx.font = "16px 'Tirproc Serif', Georgia, 'DejaVu Serif', serif";
         ctx.fillText((item.name || "?").slice(0, 8), x + 6, y + 48);
       }
       x += 80;

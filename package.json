@@ -1,14 +1,15 @@
 {
   "name": "tirproc",
   "productName": "Тирпроц",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "description": "Офлайн-редактор тир-листов",
   "main": "main.js",
   "author": "Иван Воронцов",
   "license": "UNLICENSED",
   "scripts": {
     "start": "electron .",
-    "dist": "electron-builder --win nsis"
+    "dist": "electron-builder --win nsis",
+    "dist:linux": "electron-builder --linux deb AppImage"
   },
   "devDependencies": {
     "electron": "^33.2.0",
@@ -27,7 +28,8 @@
       "app.js",
       "main.js",
       "preload.js",
-      "package.json"
+      "package.json",
+      "fonts/**"
     ],
     "win": {
       "target": [
@@ -44,6 +46,26 @@
     "extraFiles": [
       "LICENSE",
       "THIRD_PARTY_NOTICES.md"
-    ]
+    ],
+    "linux": {
+      "target": [
+        "deb",
+        "AppImage"
+      ],
+      "category": "Graphics",
+      "maintainer": "Иван Воронцов <ivanivorontsov@users.noreply.github.com>",
+      "artifactName": "Tirproc-${version}-${arch}.${ext}",
+      "executableName": "tirproc"
+    },
+    "deb": {
+      "depends": [
+        "libgtk-3-0",
+        "libnss3",
+        "libxss1",
+        "libxtst6",
+        "libasound2t64 | libasound2",
+        "fonts-dejavu-core"
+      ]
+    }
   }
 }
